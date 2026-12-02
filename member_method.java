@@ -16,7 +16,7 @@ public showPrivateData(){
 }
 }
 public class Main{
-    public static void main(strring[] args){
+    public static void main(string[] args){
         Student s = new Student();
         s.displayName();
         s.displayAge();
