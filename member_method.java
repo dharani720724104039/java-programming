@@ -5,7 +5,23 @@ class member_method{
 private void displayId(){
     System.out.println("Student id:",id);
 }
-public void 
+void displayName(){
+    System.out.println("Student name:"+name);
+}
+public void displayAge(){
+    System.out.println("Student Age:"+age);
+}
+public showPrivateData(){
+    displayId();
+}
+}
+public class Main{
+    public static void main(strring[] args){
+        Student s = new Student();
+        s.displayName();
+        s.displayAge();
+        s.showPrivateData();
+    }}
 
 
 }
